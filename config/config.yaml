@@ -1,0 +1,52 @@
+# ============================================================
+# 12306 Auto-Booking — Non-sensitive Configuration
+# Secrets (passwords, tokens) belong in .env
+# ============================================================
+
+# --- Accounts (names only; passwords in .env) ---
+accounts:
+  - default
+
+# --- Query Defaults ---
+query:
+  interval: 1.0        # seconds between polls (min: 0.2)
+  purpose: ADULT       # ADULT | STUDENT
+
+# --- Booking ---
+booking:
+  auto_book: true            # auto-submit when ticket found
+  max_retries: 5
+  seat_preferences:
+    - 二等座
+    - 一等座
+    - 商务座
+    - 软卧
+    - 硬卧
+    - 硬座
+    - 无座
+
+# --- Rate Limiting ---
+rate_limit:
+  requests_per_second: 3.0
+  burst: 5
+  penalty_seconds: 30.0
+
+# --- Notification ---
+notification:
+  on_success: true
+  on_failure: true
+  on_ticket_found: true
+
+# --- GUI ---
+gui:
+  theme: starry            # system | light | dark | starry | ocean
+  minimize_to_tray: true
+  language: zh_CN
+  window_width: 1200
+  window_height: 850
+
+# --- Logging ---
+logging:
+  level: INFO              # DEBUG | INFO | WARNING | ERROR
+  retention: 30 days
+  max_size: 10 MB

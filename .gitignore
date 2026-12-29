@@ -1,0 +1,38 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.spec
+
+# IDE
+.vscode/
+.idea/
+
+# Data (runtime)
+data/cookies/
+data/logs/
+data/cache/
+data/tasks.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local credentials, sessions and generated files
+.env.*
+!.env.example
+data/
+*.pkl
+*.log
+*.pem
+*.key
+*.sqlite*
+.pytest_cache/
+.claude/
+.codex/
